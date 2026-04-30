@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: spring-postgres
+    environment:
+      POSTGRES_DB: departament
+      POSTGRES_USER: spring
+      POSTGRES_PASSWORD: 992a52069206595059a9f5638e386570229c660e13ec5452aa0595b958ba5fa6
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
